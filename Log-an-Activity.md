@@ -1,4 +1,3 @@
-# Log an Activity Page #
 Use this page to log activities that you have done. Upon entering you will be presented with various fields that will allow you to populate your log with information. 
 Please not the following:
 - The date and time of the log are automatically set however, you may change it.
