@@ -1,4 +1,3 @@
-# Dashboard #
 The Dashboard contains some basic information about a user's account and their activity. It is also the very first page that a user will see.
 
 ![Dashboard](https://github.com/rsandz/step_project/blob/master/Documentation/Wiki%20Images/1.PNG)
