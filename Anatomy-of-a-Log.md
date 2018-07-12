@@ -11,4 +11,7 @@ The following items are recorded whenever a user enters a new log:
 
 ## Data Structure/Heirarchy ##
 
+![Data Diagram](images/data_diagram.jpg)
+
 The logging system of the application follows a hierarchy that allows data to be organized more effectively.
+
