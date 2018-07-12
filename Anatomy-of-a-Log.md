@@ -1,17 +1,26 @@
-What exactly goes into a log?
+## What exactly goes into a log?
 
-The following items are recorded whenever a user enters a new log:
-- The Project
-- The Team
-- The Action
-- The Action Type
-- Date and Time
-- Hours Doing the activity (Optional)
-- Description (Optional)
+The following items are recorded whenever a user enters a new log (Provided below are also examples of the items that can be contained in each category):
+
+- **The Project** - The projects of the group.
+- **The Team** - i.e. Management, Admin, etc.
+- **The Action** - i.e. Altered Config, Added Dependencies, etc.
+- **The Action Type** - i.e. Maintenance, Implementation
+- **Date and Time**
+- **Hours Doing the activity** (Optional)
+- **Description** (Optional)
 
 ## Data Structure/Heirarchy ##
 
 ![Data Diagram](images/data_diagram.jpg)
 
 The logging system of the application follows a hierarchy that allows data to be organized more effectively.
+
+Most of the data that goes into a log are independent of each other. The only exception is 'actions'. Actions is dependent on both the project and the action type. This means that if the user selects a new action type or project, then the list of possible actions may change.
+
+_For example:_
+
+Action 1 is of Type Action 1 and is assigned to Project 1. If the user were to switch to Project 2 in making a log, then action 1 will no longer be available. The same can be saif if the user switches to action type 2.
+
+For all other data, the user can change them without affecting other data on the page.
 
