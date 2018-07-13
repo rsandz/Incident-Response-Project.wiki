@@ -1,3 +1,4 @@
+## Table of Contents ##
 <!-- MarkdownTOC autolink="true" -->
 
 - [Welcome to the Step Project Wiki](#welcome-to-the-step-project-wiki)
