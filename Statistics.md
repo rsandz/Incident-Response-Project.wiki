@@ -16,8 +16,8 @@ Furthermore, there is also an option to compare both (1 and 2) custom statistics
 # What does statistics show? #
 
 Statistics will show two graphs:    
- - The Log Frequency graph - The amount of logs created
- - The Hours graph - The amount of hours put into an activity
+ - **The Log Frequency graph** - The amount of logs created
+ - **The Hours graph** - The amount of hours put into an activity
 
 ## Time Intervals and Navigating ##
 
@@ -28,8 +28,8 @@ The following time intervals are available for the user:
  - Weekly (7 Days)
  - Monthly (30/31 Days - Depends on _MySQL_ settings)
  - Yearly (365 Days)
- - 
-Furthermore, the graphs can be navigated using the _Left_ and _Right_ buttons located at the sides of the graph. If the date that the user is locating far in the past (or the future) then they use the **Jump to Date** Functionality. Simply enter the date and click jump.
+
+Furthermore, the graphs can be navigated using the **Left** and **Right** buttons located at the sides of the graph. If the date that the user is locating far in the past (or the future) then they use the **Jump to Date** Functionality. Simply enter the date and click jump.
 
 ## Search Functionality ##
 

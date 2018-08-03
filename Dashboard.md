@@ -5,3 +5,6 @@ The Dashboard contains some basic information about a user's account and their a
 ## The Previous entries Tab ##
 This tab has a table that contains the last few logs that the user has created. The amount shown can be configured in the `./application/config/appconfig.php` file. Note that this table does not support pagination, so try to limit the items shown to about 20.
 
+## My Info Tab ##
+In the 'My Info' Tab, the user will be able to see various information about their account.
+
