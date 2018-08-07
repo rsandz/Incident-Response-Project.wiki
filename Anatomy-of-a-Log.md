@@ -18,11 +18,13 @@ The logging system of the application follows a hierarchy that allows data to be
 
 Most of the data that goes into a log are independent of each other. The only exception is 'actions'. Actions is dependent on both the project and the action type. This means that if the user selects a new action type or project, then the list of possible actions may change.
 
->_For example:_
->Action 1 is of Type Action 1 and is assigned to Project 1. If the user were to switch to Project 2 in making a >log, then action 1 will no longer be available. The same can be said if the user switches to action type 2.
+_For example:_
+>Action 1 is of Type Action 1 and is assigned to Project 1. 
+>
+>If the user were to switch to Project 2 in making a log, then action 1 will no longer be available. The same can be said if the user switches to action type 2.
 
 Once Exception is if the Action is set to be a global action during its creation. Doing so will allow the user to select that action regardless of the current project. _(Note that the action will still be bound to the action type.)_
 
 For all other data, the user can change them without affecting other data on the page.
 
-For Information on how to create logs, see [Creating-Logs.md](this page.)
+For Information on how to create logs, see [this page](Creating-Logs.md).
